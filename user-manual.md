@@ -1,7 +1,7 @@
 # User Manual: IFRS 18 Transition Paper Workflow
 
 **Project:** IFRS 18 Transition Paper for Saher Distributors Limited
-**Status:** Revised draft for review (15 December 2026)
+**Status:** Final (15 December 2026)
 **Basis:** Prepared only from verified project records. Anything not supported by those records is marked **Not verified**.
 
 ---
