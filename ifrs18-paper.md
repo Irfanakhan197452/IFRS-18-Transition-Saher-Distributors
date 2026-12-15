@@ -12,7 +12,7 @@
 - IFRS 18 replaces IAS 1. In Pakistan, the SECP adopted it through S.R.O. 2444(I)/2025 for annual periods beginning on or after 1 January 2027 [R3].
 - For Saher, with a 30 June year end, **FY2028 (1 July 2027 – 30 June 2028) is the first IFRS 18 year**. **FY2027 is the comparative year** and must be restated [R1: C1–C3].
 - The first quarterly report under IFRS 18 will be for the quarter ending 30 September 2027. It must already show the new IFRS 18 structure [R1: C4–C5].
-- IFRS 18 does not change recognition or measurement. **Profit before tax stays the same.** What changes is the layout of the statement of profit or loss, the cash flow classification of interest and dividends, and the disclosures.
+- IFRS 18 sets requirements for presentation and disclosure [R1: ¶1]; it does not change recognition or measurement, so **profit before tax stays the same**. What changes is the layout of the statement of profit or loss, the cash flow classification of interest and dividends, and the disclosures.
 - On FY2026 figures (illustrative only), **operating profit falls from 1,845 to 1,665**. Bank profit (140) and dividends (40) move to a new Investing category. Profit before tax stays at 1,510.
 - Saher's current EBITDA (2,145) is built on the old operating profit. It may become a **management-defined performance measure (MPM)**. So may "adjusted profit after tax". Either would need audited note disclosure if it is used in public communications [R1: ¶117–123].
 - The term loan covenant cover is **5.23x** on the current EBITDA definition. It would be **4.79x** if EBITDA were rebased on IFRS 18 operating profit. These ratios are illustrative only. Contractual compliance cannot be confirmed without the loan agreement (Section 6).
@@ -42,7 +42,7 @@ This paper uses only the financial information provided for the year ended 30 Ju
 
 The S.R.O. is silent on early adoption (Section 10).
 
-**Role of ICAP.** ICAP recommends IFRS Accounting Standards to the SECP for notification [R6]. ICAP's 2025 Reports of the Boards refer to IFRS 18 [R7]. No ICAP implementation guidance on IFRS 18 was found (Section 10).
+**Role of ICAP.** ICAP's Council, on the recommendation of its Accounting Standards Board (ASB), recommends IFRS Accounting Standards to the SECP, which notifies them in the Official Gazette [R6]. For IFRS 18, the ASB consulted stakeholders in Karachi, Lahore and Islamabad and recommended adoption from the IASB effective date of 1 January 2027. The ICAP Council approved this in August 2025, and the standard was recommended to the SECP [R7: pp. 161–163]. No ICAP implementation guidance on IFRS 18 was found (Section 10).
 
 **Effective date under IFRS 18.** The standard applies to annual periods beginning on or after 1 January 2027. Earlier application is permitted but must be disclosed [R1: C1].
 
@@ -254,8 +254,7 @@ IFRS 18 leaves Saher's profit before tax and net profit unchanged but lowers rep
 
 - **Early adoption in Pakistan:** S.R.O. 2444(I)/2025 does not address it [R3].
 - **ICAP guidance:** no ICAP technical guidance specific to IFRS 18 was found.
-- **ICAP's role:** the IFRS Foundation jurisdiction profile for Pakistan [R6] was last updated in 2019. Its description of ICAP's role could not be confirmed against a more recent official source.
-- **Page references:** the IFRS Foundation HTML editions [R1, R2] have no page numbers, so references are to paragraphs only.
+- **Page references:** the IFRS Foundation HTML editions [R1, R2] have no page numbers, so references are to paragraphs. Page numbers for [R7] were read from the printed page footers of the online document.
 - **Application to a listed company:** whether the December 2026 agenda decision [R4], which addresses a private entity, applies to Saher's investor briefings depends on facts not provided.
 - **IAS 28 ¶18 eligibility:** whether Saher qualifies for the C7 option has not been assessed.
 - **WWF:** whether WWF is an income tax under IAS 12 has not been verified.
@@ -267,5 +266,5 @@ IFRS 18 leaves Saher's profit before tax and net profit unchanged but lowers rep
 - **[R3]** Securities and Exchange Commission of Pakistan. S.R.O. 2444(I)/2025, *Adoption of IFRS 18 and IFRS 19*, dated 12 December 2025 (posted 18 December 2025). https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/
 - **[R4]** IFRS Foundation. *IFRIC Update November 2026*, Addendum, "Management-defined Performance Measures—Public Communications (IFRS 18)", Agenda Paper 9, published December 2026. https://www.ifrs.org/news-and-events/updates/ifric/2026/ifric-update-november-2026/
 - **[R5]** IFRS Foundation. *IASB Update December 2026*, "Finalisation of agenda decisions (Agenda Paper 12A)", meeting of 9 December 2026. https://www.ifrs.org/news-and-events/updates/iasb/2026/iasb-update-december-2026/
-- **[R6]** IFRS Foundation. *Use of IFRS Standards by jurisdiction: Pakistan*. https://ifrs.org/use-around-the-world/use-of-ifrs-standards-by-jurisdiction/view-jurisdiction/pakistan
-- **[R7]** Institute of Chartered Accountants of Pakistan. *Reports of the Boards 2025*. https://icap.org.pk/view/?add=per%2Ficap%2Fannualreports%2F&file=Reports-of-the-Boards-2025.pdf
+- **[R6]** Institute of Chartered Accountants of Pakistan. *Financial Reporting Standards* (web page). https://temp.icap.org.pk/standards
+- **[R7]** Institute of Chartered Accountants of Pakistan. *Reports of the Boards 2025*, Accounting Standards Board report, pp. 161–163. https://icap.org.pk/view/?add=per%2Ficap%2Fannualreports%2F&file=Reports-of-the-Boards-2025.pdf
